@@ -1,4 +1,4 @@
-# Password Strength Checker
+# Password Checker
 
 A beginner-friendly Python project that evaluates password strength based on length, character diversity, and common password detection.
 
