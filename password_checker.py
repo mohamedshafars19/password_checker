@@ -1,6 +1,7 @@
 
 import string
 import getpass
+from pathlib import Path
 
 def check_password(password):
 
@@ -30,7 +31,8 @@ def check_password(password):
 
     # Check common passwords
     try:
-        with open("common.txt", "r") as file:
+        common_file = Path(__file__).parent / "common.txt"
+        with open(common_file, "r") as file:
             common_passwords = file.read().splitlines()
     except FileNotFoundError:
         common_passwords = [
