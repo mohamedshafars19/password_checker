@@ -45,7 +45,7 @@ git clone https://github.com/mohamedshafars19/password_checker.git
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Password-Strength-Checker
+cd password_checker
 ```
 
 ### 3. Run the Program
@@ -73,6 +73,12 @@ python password_checker.py
 | 4 | Okay |
 | 5 | Pretty Good |
 | 6–7 | Strong |
+
+### Character Diversity Scoring
+
+- More than 1 character type: 1 point
+- More than 2 character types: 1 point
+- More than 3 character types: 1 point
 
 ## Sample Output
 
